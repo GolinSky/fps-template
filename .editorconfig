@@ -1,0 +1,25 @@
+﻿root = true
+
+[*]
+# Private fields (default) should start with _
+dotnet_naming_rule.private_instance_fields_should_be_underscore_camel_case.severity = suggestion
+dotnet_naming_rule.private_instance_fields_should_be_underscore_camel_case.symbols = private_instance_fields
+dotnet_naming_rule.private_instance_fields_should_be_underscore_camel_case.style = underscore_camel_case
+
+dotnet_naming_symbols.private_instance_fields.applicable_kinds = field
+dotnet_naming_symbols.private_instance_fields.applicable_accessibilities = private
+
+dotnet_naming_style.underscore_camel_case.capitalization = camel_case
+dotnet_naming_style.underscore_camel_case.required_prefix = _
+
+# Serialized fields (Unity) should be camelCase (no underscore)
+dotnet_naming_rule.serialized_fields_should_be_camel_case.severity = suggestion
+dotnet_naming_rule.serialized_fields_should_be_camel_case.symbols = serialized_fields
+dotnet_naming_rule.serialized_fields_should_be_camel_case.style = camel_case
+
+dotnet_naming_symbols.serialized_fields.applicable_kinds = field
+dotnet_naming_symbols.serialized_fields.applicable_accessibilities = private
+dotnet_naming_symbols.serialized_fields.required_modifiers = must_be_serialized
+
+dotnet_naming_style.camel_case.capitalization = camel_case
+dotnet_naming_style.camel_case.required_prefix =
